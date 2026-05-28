@@ -1,7 +1,7 @@
 <h1 align="center">Hi there, I'm Chen Shu Yan (Ashley)! 👋</h1>
 
 <p align="center">
-  🌏 Based in Johor, Malaysia &nbsp;|&nbsp; ⚡ Passionate about AI, Systems & Full-Stack Engineering
+  🌏 Based in Pahang, Malaysia &nbsp;|&nbsp; ⚡ Passionate about AI, Systems & Full-Stack Engineering
 </p>
 
 <p align="center">
